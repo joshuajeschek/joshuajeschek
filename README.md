@@ -52,6 +52,6 @@ Typst                    2 repos             █░░░░░░░░░░�
 <!--END_SECTION:waka-->
 
 ### Current(ish) xkcd
-<a id="xkcd-a" title="UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting." href="https://www.xkcd.com" target="_blank">
-        <img align="center" id="xkcd-img" src="https://imgs.xkcd.com/comics/metacleaner.png" alt="UPDATE: I'm reading the metacleaner's maintenance manual and I've learned something very upsetting." height=300 />
+<a id="xkcd-a" title="Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember." href="https://www.xkcd.com" target="_blank">
+        <img align="center" id="xkcd-img" src="https://imgs.xkcd.com/comics/restrictions.png" alt="Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember." height=300 />
 </a>
