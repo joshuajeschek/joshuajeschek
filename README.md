@@ -52,6 +52,6 @@ Typst                    2 repos             █░░░░░░░░░░�
 <!--END_SECTION:waka-->
 
 ### Current(ish) xkcd
-<a id="xkcd-a" title="Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember." href="https://www.xkcd.com" target="_blank">
-        <img align="center" id="xkcd-img" src="https://imgs.xkcd.com/comics/restrictions.png" alt="Making them do age verification is silly enough, but the real insult is giving them a CAPTCHA full of Earth objects that they barely remember." height=300 />
+<a id="xkcd-a" title="Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores." href="https://www.xkcd.com" target="_blank">
+        <img align="center" id="xkcd-img" src="https://imgs.xkcd.com/comics/bank_exchange.png" alt="Sadly, regulations prohibit them from accepting most idle games, but their coverage is otherwise pretty good--I got a huge payout when I found an old Windows drive with my Space Cadet Pinball high scores." height=300 />
 </a>
