@@ -52,6 +52,6 @@ Typst                    2 repos             █░░░░░░░░░░�
 <!--END_SECTION:waka-->
 
 ### Current(ish) xkcd
-<a id="xkcd-a" title="Hello, internet friends." href="https://www.xkcd.com" target="_blank">
-        <img align="center" id="xkcd-img" src="https://imgs.xkcd.com/comics/internet_friends.png" alt="Hello, internet friends." height=300 />
+<a id="xkcd-a" title="I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!" href="https://www.xkcd.com" target="_blank">
+        <img align="center" id="xkcd-img" src="https://imgs.xkcd.com/comics/monthly.png" alt="I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!" height=300 />
 </a>
