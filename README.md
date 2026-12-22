@@ -52,6 +52,6 @@ Typst                    2 repos             █░░░░░░░░░░�
 <!--END_SECTION:waka-->
 
 ### Current(ish) xkcd
-<a id="xkcd-a" title="I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!" href="https://www.xkcd.com" target="_blank">
-        <img align="center" id="xkcd-img" src="https://imgs.xkcd.com/comics/monthly.png" alt="I don't see why they say to do a test restore from backup so often. A lot of the time it doesn't work and we lose everything!" height=300 />
+<a id="xkcd-a" title="It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it." href="https://www.xkcd.com" target="_blank">
+        <img align="center" id="xkcd-img" src="https://imgs.xkcd.com/comics/landing_rockets.png" alt="It's just that it's not on the aerospace licensing exam for Earth, so we never had to learn it." height=300 />
 </a>
