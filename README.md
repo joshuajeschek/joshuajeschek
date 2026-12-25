@@ -52,6 +52,6 @@ Typst                    2 repos             █░░░░░░░░░░�
 <!--END_SECTION:waka-->
 
 ### Current(ish) xkcd
-<a id="xkcd-a" title="And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one." href="https://www.xkcd.com" target="_blank">
-        <img align="center" id="xkcd-img" src="https://imgs.xkcd.com/comics/observatory.png" alt="And we keep having to swivel the telescope to avoid the sun. I'm gonna try to switch to the shift with lots of little stars instead of one big one." height=300 />
+<a id="xkcd-a" title="Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction." href="https://www.xkcd.com" target="_blank">
+        <img align="center" id="xkcd-img" src="https://imgs.xkcd.com/comics/triple_slit_experiment.png" alt="Finally, we can add a third slit to all our tiny experiments and stop having to worry about the stupid wavefunction." height=300 />
 </a>
